@@ -34,32 +34,32 @@ Goals for today create Kanban page
 <h1>Thursday</h1>
 
 ## Albert
-1. 
+1. Visited a friend, started DB draft
 
-2. 
+2. Need to fill in details of DB field
 
-3. 
+3. Angular understanding
 
 ## Sergio
-1. 
+1. Finished project 1, WOrk on debugging
 
-2. 
+2. Focus on project 2
 
-3. 
+3. Angular and Spring
 
 ## That
-1. 
+1. Watched some videos on Angular
 
-2. 
+2. Focus on Spring
 
-3. 
+3. No roadblocks
 
 ## Damola
-1. 
+1. Work on Project 1
 
-2. 
+2. Finish Project 1
 
-3. 
+3. Project 1
 ---
 
 <h1>Friday</h1>
