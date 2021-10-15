@@ -47,7 +47,7 @@ Goals for today create Kanban page
 
 3. Angular and Spring
 
-## That
+## Ton
 1. Watched some videos on Angular
 
 2. Focus on Spring
@@ -65,30 +65,30 @@ Goals for today create Kanban page
 <h1>Friday</h1>
 
 ## Albert
-1. 
+1. Worked on DB for Pokemon trading system(black market)
 
-2. 
+2. Post proposal on slack, Start work on backend, Ball rolling Saturday 
 
-3. 
+3. Angular
 
 ## Sergio
-1. 
+1. Worked on Portfolio
 
-2. 
+2. Project
 
-3. 
+3. Angular and use, Time management
 
-## That
-1. 
+## Ton
+1. Worked on portfolio, watched videos on angular fullstack
 
-2. 
+2. Continue on project
 
-3. 
+3. Angular
 
 ## Damola
-1. 
+1. Project 1 all night
 
-2. 
+2. Finish mapping for data output
 
-3. 
+3. Angular and Frontend and Backend
 ---
