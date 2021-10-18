@@ -35,6 +35,40 @@
 <h1>Monday</h1>
 ## Albert
 
+1. Finished standard CRUD methods and FrontLogin, Found a way to add a cookie, Login Promise
+
+2. User work and debugging on FindUserByUsername
+
+3. Working on Cookie
+
+## Sergio
+
+1. Worked on UserServices
+
+2. Push the Userservices, work on MarketResource
+
+3. MarketResource
+
+## Ton 
+
+1. Completed Json resources
+
+2. Finish Usersevices and study for QC
+
+3. No Roadblocks
+
+## Damola
+
+1. Worked on Wishlist Services and Resources
+
+2. Finish rest of Spring Stack Video
+
+3. Studying Spring
+
+---
+<h1>Tuesday</h1>
+## Albert
+
 1. 
 
 2. 
