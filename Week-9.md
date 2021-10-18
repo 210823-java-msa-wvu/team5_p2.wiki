@@ -59,7 +59,7 @@
 
 ## Damola
 
-1. Worked on Wishlist Services and Resources
+1. Worked on Wishlist Services and Resources, Reviewed Errors and changes to resolve with Ton
 
 2. Finish rest of Spring Stack Video
 
