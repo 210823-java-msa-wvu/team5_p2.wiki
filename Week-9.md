@@ -65,8 +65,45 @@
 
 3. Studying Spring
 
+<h2>GOAL FOR TODAY</h2>
+Finish all backend for preparation for 
+
 ---
 <h1>Tuesday</h1>
+## Albert
+
+1. Spent a lot of time on debugging cookies, Postman had issue sending cookie, finished user sending balance
+
+2. Ready to help with debugging, demonstrate cookie testing
+
+3. Angular fear
+
+## Sergio
+
+1. Worked on Deal backend, Delete deal by Id
+
+2. Testing further
+
+3. Method to finish and add cookie
+
+## Ton 
+1. Prepare for QC, work on Transactions
+
+2. Test Transactions today
+
+3. Angular, QC and Testing browser
+
+## Damola
+
+1. Finished wishlist view from user object service and resource 
+
+2. Work on testing wishlist items
+
+3. QC preparation
+
+---
+
+<h1>Wednesday</h1>
 ## Albert
 
 1. 
@@ -84,6 +121,7 @@
 3. 
 
 ## Ton 
+
 1. 
 
 2. 
@@ -97,5 +135,4 @@
 2. 
 
 3. 
-
 ---
