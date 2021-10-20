@@ -106,33 +106,33 @@ Finish all backend for preparation for
 <h1>Wednesday</h1>
 ## Albert
 
-1. 
+1. Testing and debugging backend wrap up
 
-2. 
+2. Work on Angular frontend. Planning for setup, NgServe, and divide workflow
 
-3. 
+3. Uncertainty of Angular
 
 ## Sergio
 
-1. 
+1. Testing and QC studying
 
-2. 
+2. Focus on Angular
 
-3. 
+3. Angular
 
 ## Ton 
 
-1. 
+1. Worked on project backend. Studied for QC
 
-2. 
+2. Learning Angular 
 
-3. 
+3. Angular
 
 ## Damola
 
-1. 
+1. Studying QCs, Testing backend
 
-2. 
+2. Focus more on Angular and resolve input simplification for add on wishlist.
 
-3. 
+3. Angular
 ---
