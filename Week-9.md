@@ -136,3 +136,36 @@ Finish all backend for preparation for
 
 3. Angular
 ---
+<h1>Thursday</h1>
+## Albert
+
+1. Watching video of angular
+
+2. Plan to go over Ton's code, and understand modules
+
+3. Getting Angular to work
+
+## Sergio
+
+1. Working on angular and creating package
+
+2. utilize Ton's code as a guideline for work
+
+3. Angular
+
+## Ton 
+
+1. Created pokemon angular reference for frontend side to connect to DB, 
+
+2. create angular login features
+
+3. no roadblocks
+
+## Damola
+
+1. Worked on running angular package
+
+2. Work more with angular create navbar
+
+3. Angular
+---
