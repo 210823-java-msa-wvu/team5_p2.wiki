@@ -169,3 +169,36 @@ Finish all backend for preparation for
 
 3. Angular
 ---
+<h1>Friday</h1>
+## Albert
+
+1. Buy implemented, Add to wishlist added, search as well
+
+2. Work on form data complete submission
+
+3. Form data date sending
+
+## Sergio
+
+1. Checking Angular
+
+2. Use a guideline for creating Transactions
+
+3. Balance checking
+
+## Ton 
+
+1. Finished login and register
+
+2. Work on component integration
+
+3. no roadblocks
+
+## Damola
+
+1. Create components and interface for wishlist
+
+2. Work more with angular create navbar
+
+3. Angular
+---
