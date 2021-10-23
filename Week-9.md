@@ -202,3 +202,36 @@ Finish all backend for preparation for
 
 3. Angular
 ---
+<h1>Saturday</h1>
+## Albert
+
+1. Trying to add expandable sidenav
+
+2. Improve aesthetics
+
+3. No real roadblocks currently
+
+## Sergio
+
+1. Stuck on balance output
+
+2. Work on balance output
+
+3. Merging to main repo
+
+## Ton 
+1. Made pokemon model, updated previous
+
+2. Finish controller for model
+
+3. No roadblocks
+
+## Damola
+
+1. Stuck on component
+
+2. Work on wishlist and then transactions and deals
+
+3. Modul setup
+
+---
