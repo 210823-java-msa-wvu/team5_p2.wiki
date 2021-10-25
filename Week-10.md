@@ -37,34 +37,34 @@
 
 ## Albert
 
-1. 
+1. Added Auction support(Bidding) must enter price larger and will auto decrease balance
 
-2. 
+2. Integrate with Ton
 
-3. 
+3. Integration 
 
 ## Sergio
 
-1. 
+1. Worked on main page UI background
 
-2. 
+2. Continue working on p2
 
-3. 
+3. Integration
 
 ## Ton
  
-1. 
+1. Improved main page UI
 
-2. 
+2. Continue working on 
 
-3. 
+3. Integration
 
 ## Damola
 
-1. 
+1. Made transaction table
 
-2. 
+2. Figure out date output
 
-3. 
+3. Integration
 
 ---
