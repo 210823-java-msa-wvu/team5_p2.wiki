@@ -69,3 +69,39 @@
 3. Integration
 
 ---
+
+<h1>Tuesday</h1>
+
+## Albert
+
+1. Environment updates, 
+
+2. Deployment to online
+
+3. EC2 Adjustment
+
+## Sergio
+
+1. Array studying
+
+2. Deployment to online
+
+3. EC2 Adjustment
+
+## Ton
+ 
+1. Created EC2 for frontend, updated backend
+
+2. Deployment to online
+
+3. EC2 Adjustment
+
+## Damola
+
+1. Program reviewed 
+
+2. Deployment to online
+
+3. EC2 Adjustment
+
+---
