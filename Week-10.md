@@ -105,3 +105,38 @@
 3. EC2 Adjustment
 
 ---
+<h1>Wednesday</h1>
+
+## Albert
+
+1. 
+
+2. 
+
+3. No roadblocks
+
+## Sergio
+
+1. 
+
+2. 
+
+3. No roadblocks
+
+## Ton
+ 
+1. 
+
+2. 
+
+3. No roadblocks
+
+## Damola
+
+1. 
+
+2. 
+
+3. No roadblocks
+
+---
